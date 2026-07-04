@@ -3,10 +3,10 @@
 An end-to-end Machine Learning web application that predicts whether a student is likely to get placed based on academic performance, skills, and extracurricular activities.
 
 The application consists of a **React frontend**, **Flask REST API backend**, **Random Forest Machine Learning model**, and is fully **Dockerized** for easy deployment.
+---
 Name : Nigam Prasad Lenka
 Email id : nigam.23bce11432@vitbhopal.ac.in
 MPOnline batch : 1(A)
----
 
 # 📌 Features
 
